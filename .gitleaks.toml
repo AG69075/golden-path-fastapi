@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Sorties générées"
+paths = ['''(^|/)\.dart_tool/''', '''(^|/)build/''']
